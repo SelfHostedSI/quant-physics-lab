@@ -2,6 +2,10 @@
 
 Reproducible NumPy study demonstrating four 50-seed bootstrap-certified 4-bit microscaling laws (all `50/50` seeds consistent, 95 % CI):
 
+![quant-physics-lab Obsidian & Sapphire Overview](./docs/preview.png)
+
+> **Want this on your own data?** Free hardware check: https://www.stevenkramp.de/check/?src=gh
+
 | Law | Comparison (20× Channel Outliers) | Mean Delta (50 Seeds) | 95 % Bootstrap CI |
 |---|---|---:|---|
 | 1 | Walsh-Hadamard on MXFP4 (`B32/E8M0`) | **`+3.973 dB`** | `[+3.899, +4.047]` |
