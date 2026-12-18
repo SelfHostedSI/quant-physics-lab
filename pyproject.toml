@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quant-physics-lab"
+version = "1.0.0"
+description = "Reproducible 50-seed 4-bit microscaling quantization physics benchmark (MXFP4 vs NVFP4 vs Hadamard)."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.13"
+authors = [{ name = "Steven Kramp" }]
+dependencies = ["numpy>=1.26"]
+
+[project.urls]
+Homepage = "https://www.stevenkramp.de/lab/quantization-explorer/"
+Repository = "https://github.com/SelfHostedSI/quant-physics-lab"
+
+[tool.setuptools]
+py-modules = ["quant_crossover_repro"]
